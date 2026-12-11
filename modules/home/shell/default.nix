@@ -8,7 +8,6 @@
 
   home.packages = with pkgs; [
     devbox
-    devenv
     ghq
   ];
 
@@ -16,6 +15,10 @@
     enable = true;
     nix-direnv.enable = true;
     silent = true;
+  };
+
+  programs.devenv = {
+    enable = true;
   };
 
   programs.bat = {
