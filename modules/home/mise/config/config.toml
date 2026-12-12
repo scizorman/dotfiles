@@ -5,4 +5,4 @@ pipx.uvx = false
 "npm:@anthropic-ai/claude-code" = { version = "2.1.346", allow_builds = ["@anthropic-ai/claude-code"] }
 "npm:@github/copilot" = "1.0.125"
 "npm:@openai/codex" = "0.177.3"
-"pipx:snowflake-cli" = "3.35.0"
+"pipx:snowflake-cli" = "3.36.0"
